@@ -7,9 +7,9 @@ This web application is clone of AirBnb. Its features:
 1. Review existing rentals properties
 2. Read only reviews and photos
 3. Signed up users are able to:
-3.1 create their spots for rent with photos and detailed information.
-3.2 read, create, update and remove reviews with photos;
-3.3 owner of a property is able to manage it: create, update and delete.
+* 3.1 create their spots for rent with photos and detailed information.
+* 3.2 read, create, update and remove reviews with photos;
+* 3.3 owner of a property is able to manage it: create, update and delete.
 
 ## Database Schema Design
 
@@ -22,5 +22,5 @@ This web application is clone of AirBnb. Its features:
 ## Redux state pseudocode
 
 1. When app is loaded check for current user
-1.2 If the user is not logged in then load all available spots
-1.3 If the user logged in load its spots, bookings and reviews
+* 1.2 If the user is not logged in then load all available spots
+* 1.3 If the user logged in load its spots, bookings and reviews
