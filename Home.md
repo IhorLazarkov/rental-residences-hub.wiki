@@ -20,3 +20,6 @@ This web application is clone of AirBnb. Its features:
 
 
 ## Redux state pseudocode
+
+1. When app is loaded check for current user
+1.3 If the user logged in load its spots, bookings and reviews
