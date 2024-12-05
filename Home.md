@@ -1,4 +1,4 @@
-#Welcome to the rental-residences-hub wiki!
+# Welcome to the rental-residences-hub wiki!
 
 ## Database Schema Design
 
