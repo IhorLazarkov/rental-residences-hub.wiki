@@ -1,6 +1,11 @@
 Welcome to the rental-residences-hub wiki!
 
-# Database schema image
-<img width="742" alt="airbnb-db-schema" src="https://github.com/user-attachments/assets/3f1dd3ed-1663-4042-b3b3-794edf6ceef1">
+## Database Schema Design
+
+![airbnb-database-schema]
+
+[airbnb-database-schema]: https://appacademy-open-assets.s3.us-west-1.amazonaws.com/Modular-Curriculum/content/week-12/airbnb-db-schema.png
+[airbnb-db-diagram-info]: https://appacademy-open-assets.s3.us-west-1.amazonaws.com/Modular-Curriculum/content/week-12/airbnb-db-diagram-info.txt
+
 
 # Redux state pseudocode
