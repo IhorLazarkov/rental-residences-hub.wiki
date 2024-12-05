@@ -22,5 +22,5 @@ This web application is clone of AirBnb. Its features:
 ## Redux state pseudocode
 
 1. When app is loaded check for current user
-1.2. If the user is not logged in then load all available spots
-1.3. If the user logged in load its spots, bookings and reviews
+1.2 If the user is not logged in then load all available spots
+1.3 If the user logged in load its spots, bookings and reviews
