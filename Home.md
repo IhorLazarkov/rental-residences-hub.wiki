@@ -1,5 +1,16 @@
 # Welcome to the rental-residences-hub wiki!
 
+This web application is clone of AirBnb. Its features:
+
+## Features
+
+1. Review existing rentals properties
+2. Read only reviews and photos
+3. Signed up users are able to:
+3.1 create their spots for rent with photos and detailed information.
+3.2 read, create, update and remove reviews with photos;
+3.3 owner of a property is able to manage it: create, update and delete.
+
 ## Database Schema Design
 
 ![airbnb-database-schema]
